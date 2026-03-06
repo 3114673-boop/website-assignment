@@ -1,0 +1,15 @@
+body {  
+  Background-color:red and blue;
+}  
+
+footer{
+    background-color: rgb(184, 23, 23);
+    color: rgb(17, 22, 97);
+    position: fixed;
+    position: bottom;
+    left: 0%;
+    bottom: 0px;
+    width: 100%;
+    text-align: center;
+    height: 100px;
+}
